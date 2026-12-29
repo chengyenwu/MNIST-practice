@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+data/
+log/
+layer_record/
+*.pth
+*.pt
+*.o
+Training_pytorch/NeuroSIM/temp.log
